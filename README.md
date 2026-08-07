@@ -1,171 +1,94 @@
-<div align="center">
+## Nitin Savio Bada
 
-<h1>Nitin Savio Bada</h1>
+**Quantitative Developer · High-Performance Systems Engineer · C++ & Python**
 
-<p>
-<strong>Full-Stack Engineer &nbsp;·&nbsp; Production AI Systems &nbsp;·&nbsp; M.Sc Mathematics & Computing</strong>
-</p>
-
-<p>
-I ship complete systems end-to-end — React / Next.js frontends, FastAPI backends,<br>
-async Rust workers, Scala 3 / ZIO microservices, and AI pipelines with real correctness guarantees.
-</p>
-
-<p><b>40 repos · ~63,000 LOC · Python · TypeScript · Rust · Scala 3</b></p>
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nitinsaviobada/)
-&nbsp;
-[![LeetCode Knight](https://img.shields.io/badge/LeetCode-Knight_%C2%B7_Top_3%25-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/savio0000000000)
-
-</div>
+M.Sc Mathematics and Computing (CGPA 8.89/10, Top 3) | Stochastic Calculus · Numerical Linear Algebra · Convex Optimization  
+LeetCode Guardian (Global Top 2%, Rating 2000+) | Lock-Free Systems · Cache-Aware Design · Market Microstructure
 
 ---
 
-## → What I Build, End-to-End
+### ⚡ What I Build
 
-| Layer | Technologies |
-|-------|-------------|
-| **Frontend** | React 18/19 · Next.js 16 App Router · TypeScript · Tailwind CSS · Vite · Astro 6 · Plasmo (Chrome Extension) |
-| **Backend** | FastAPI (async + Pydantic v2) · Scala 3 / ZIO 2 (pure functional) · Rust (Tokio async) · Python asyncio |
-| **AI / LLM** | CrewAI Flows · LangGraph StateGraph · custom goal-driven graph engines · NVIDIA NIM · OpenAI · DeepSeek · Claude · HuggingFace |
-| **AI Patterns** | 3-tier model routing · circuit breakers · 5-stage JSON recovery · Redis-cached fallback chains · confidence floors |
-| **Databases** | PostgreSQL · Redis · ClickHouse · BigQuery · FAISS (vector) · SQLite |
-| **Event-Driven** | GCP Pub/Sub · Apache Kafka · Redis Streams · WebSocket · SSE |
-| **Security** | AES-256-GCM zero-knowledge (client-only) · JWT · Redis rate limiting · PostgreSQL RLS multi-tenancy · immutable audit logs |
-| **DevOps** | Docker Compose (11 repos) · Kubernetes + Helm (3 repos) · Vercel · Render · GitHub Actions |
-| **Testing** | Hypothesis property-based · Playwright E2E · ZIO Test + Testcontainers · Cargo unit/integration · adversarial red-team suites |
+I design and implement **sub-microsecond trading infrastructure** in modern C++.
+
+| System | Metric | Stack |
+|--------|--------|-------|
+| **Lock-Free Limit Order Book** | 1.2M+ events/sec, **<450ns wire-to-wire** | C++17, Boost, lock-free queues, cache-line padding |
+| **Derivatives Pricing Engine** | 10M+ Monte Carlo paths in **<12ms** | C++20, SIMD/AVX-512, pybind11, Python |
+| **HFT Market Replay Engine** | 50GB+ PCAP parsed, **300% faster ingestion** | C++, DPDK, custom binary serialization |
+| **Memory Allocator Optimization** | **4% reduction** in L1/L2 cache misses | C, jemalloc, concurrent thread-caching |
 
 ---
 
-## ◎ Featured Projects
+### 🎯 Core Competencies
 
-### 1. 🧾 Receipt → Journal Entry Generator &nbsp; *(Flagship)*
-**Multimodal AI that converts receipts and invoices into balanced double-entry journal entries — or quarantines them.**
+**Low-Latency Systems**
+- Lock-free data structures, cache-line padding, false sharing elimination
+- Branch prediction optimization, dense arrays for O(1) price-level access
+- Kernel-bypass networking (DPDK), TCP/UDP multicast tuning
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000?logo=vercel&logoColor=white)](https://artificial-intelligence-receipt-to.vercel.app)&nbsp;&nbsp;[![Code](https://img.shields.io/badge/Code-181717?logo=github&logoColor=white)](https://github.com/NITIN9181/Artificial-Intelligence-Receipt-to-Journal-Entry-Generator)
+**Quantitative Methods**
+- Black-Scholes pricing, Greeks computation, Monte Carlo simulation
+- Stochastic volatility modeling (nonlinear ODEs, Runge-Kutta integration)
+- SIMD/AVX-512 vectorization, C++ multithreading
 
-`Next.js 16` `React 19` `FastAPI` `PostgreSQL` `NVIDIA NIM` `Ollama` `Supabase`
-
-> **Why it's hard:** The LLM is treated as untrusted input — no entry posts unless `sum(debits) == sum(credits)`. Failures quarantine; they never silently correct. A **5-stage JSON recovery pipeline** (strip → parse → json-repair → regex → human review) handles non-determinism. GnuCash chart-of-accounts import/export. Preparer / Reviewer / Admin approval workflow. Posted ledger is **immutable by DB trigger** — corrections via reversing entries only.
-
----
-
-### 2. 🏢 Accounts-Payable Workflow AI Agent
-**Full-stack AP automation: OCR → three-way match → vendor-relative anomaly scoring → SLA-tiered approval workflow.**
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000?logo=vercel&logoColor=white)](https://ap-workflow-frontend.vercel.app)&nbsp;&nbsp;[![Code](https://img.shields.io/badge/Code-181717?logo=github&logoColor=white)](https://github.com/NITIN9181/Accounts-Payable-Workflow-AI-Agent)
-
-`React 18` `TypeScript` `FastAPI` `PostgreSQL` `Redis` `scikit-learn` `NVIDIA NIM` `WebSocket`
-
-> **Why it's hard:** A $50k invoice is routine for one vendor and fraud for another. Z-score + Isolation Forest scores each invoice against **that vendor's own historical baseline** — not a global mean. SHA-256 + fuzzy dedup stops double-pays. Real-time WebSocket approvals with SLA timers. **18 Hypothesis property-based tests** covering audit invariants, ensemble anomaly math, and three-way matching idempotency.
+**Systems Engineering**
+- Linux kernel tuning, memory allocators (jemalloc contributions)
+- Custom binary serialization, sequential disk I/O optimization
+- KDB+/q, Redis, PostgreSQL
 
 ---
 
-### 3. 🔐 CipherDrop — Zero-Knowledge Encrypted File Sharing
-**The server never sees the decryption key — by construction, not by policy.**
+### 🏆 Competitive Programming
 
-[![Code](https://img.shields.io/badge/Code-181717?logo=github&logoColor=white)](https://github.com/NITIN9181/CipherDrop)
-
-`Next.js 16` `TypeScript` `Web Crypto API (AES-256-GCM)` `PostgreSQL` `Redis`
-
-> **Why it's hard:** AES-256-GCM encryption / decryption runs entirely in the browser via the Web Crypto API. The key lives in the URL `#fragment` (RFC 3986) — never transmitted to the server, never logged, never stored. A **`zero-knowledge.spec.ts` Playwright test intercepts every HTTP request** in the share flow and fails the suite if the key appears anywhere on the wire.
+**LeetCode Guardian** — Global Top 2% (Rating 2000+)  
+500+ problems solved | Dynamic Programming · Graph Theory · Advanced Data Structures  
+Consistently top 3% in weekly global contests under strict time constraints
 
 ---
 
-### 4. 🔍 Distributed Technographic Discovery Engine
-**Rust crawler → Python fingerprinter → TypeScript dashboard: three runtimes, one pipeline, row-level multi-tenancy.**
+### 🛠 Tech Stack
 
-[![Code](https://img.shields.io/badge/Code-181717?logo=github&logoColor=white)](https://github.com/NITIN9181/Distributed-Technographic-Discovery-Engine)
+**Languages & Standards**
+![C++](https://img.shields.io/badge/C++-17/20-blue?logo=c%2B%2B)
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python)
+![C](https://img.shields.io/badge/C-99/11-A8B9CC?logo=c)
 
-`Rust (Tokio)` `Python` `TypeScript / React` `Redis Streams` `PostgreSQL RLS` `Kubernetes`
+**Quant & Systems**
+![Boost](https://img.shields.io/badge/Boost-1.82+-00599C)
+![SIMD](https://img.shields.io/badge/SIMD-AVX--512-orange)
+![DPDK](https://img.shields.io/badge/DPDK-Kernel--Bypass-red)
+![pybind11](https://img.shields.io/badge/pybind11-Python_Bindings-green)
 
-> **Why it's hard:** Each runtime was chosen for what it's best at — Rust for raw crawl throughput, Python for fingerprinting ecosystem breadth, TypeScript for UI. They coordinate via Redis Streams with backpressure. **PostgreSQL Row-Level Security** enforces per-tenant isolation at the database layer, not the application layer. Deployed on Kubernetes with independent horizontal scaling per service.
+**Databases & Data**
+![KDB+/q](https://img.shields.io/badge/KDB%2B%2Fq-Time--Series-0096D6)
+![Redis](https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14+-4169E1?logo=postgresql)
 
----
-
-### 5. ✈️ Flight Watch — Event-Driven Aviation Analytics (Scala 3 / ZIO)
-**5-microservice pipeline: live ADS-B ingest → anomaly detection → BigQuery analytics — pure functional, all the way down.**
-
-[![Code](https://img.shields.io/badge/Code-181717?logo=github&logoColor=white)](https://github.com/NITIN9181/flightwatch)
-
-`Scala 3` `ZIO 2` `GCP Pub/Sub` `BigQuery` `PostgreSQL` `ZIO Test` `Testcontainers`
-
-> **Why it's hard:** Pure functional Scala 3 with ZIO 2 — no mutable state, no exceptions, errors are values. Each microservice is independently testable via **ZIO Test with Testcontainers** spinning up real PostgreSQL and emulated Pub/Sub. Correctness is a proof, not a hope.
-
----
-
-### 6. 🤖 hive — Self-Evolving Multi-Agent Operating System
-**Generates its own workflow graph topology at runtime and rewires itself on failure — not a hardcoded DAG.**
-
-[![Code](https://img.shields.io/badge/Code-181717?logo=github&logoColor=white)](https://github.com/NITIN9181/hive)
-
-`Python` `Claude API (Anthropic)` `FastAPI` `Custom Graph Engine` `Kubernetes`
-
-> **Why it's hard:** Unlike CrewAI (static flows) or LangGraph (predefined graph), hive's entire topology is **generated by the coding agent at runtime**. Each node has a local reasoning model; edges are LLM-generated routing conditions. On failure, the graph re-evolves. Deployed on Kubernetes with per-node resource isolation and shared memory across nodes.
+**Tools & Platforms**
+![Linux](https://img.shields.io/badge/Linux-Kernel_Tuning-FCC624?logo=linux)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker)
+![CMake](https://img.shields.io/badge/CMake-Build-064F8C?logo=cmake)
+![Git](https://img.shields.io/badge/Git-VCS-F05032?logo=git)
 
 ---
 
-## ⚡ Engineering Principles I Always Apply
+### 📌 Pinned Projects
 
-- **AI output is untrusted input** — validate invariants (balance equations, schema contracts, confidence floors) before any state mutation
-- **3-tier model routing** — expensive reasoning models for complex planning only; route classification and retrieval to fast, cheap models  
-- **Defense-in-depth for autonomous agents** — rate limits, confidence floors, cooldowns, protected flags, full audit trails before any irreversible action
-- **Immutable audit logging** — every state transition captured before/after; posted records locked at the DB layer, corrected by reversal entries, never edits
-- **Zero-knowledge by architecture** — key material stays in the browser; the server stores only ciphertext
-
----
-
-## 🛠 Tech Stack
-
-**Frontend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?logo=astro&logoColor=white)
-
-**Backend & Systems**
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![Scala 3](https://img.shields.io/badge/Scala_3-DC322F?logo=scala&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
-
-**AI / LLM**
-
-![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-76B900?logo=nvidia&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF0000?logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?logo=huggingface&logoColor=000)
-
-**Databases & Events**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?logo=clickhouse&logoColor=000)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?logo=apachekafka&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?logo=googlebigquery&logoColor=white)
-
-**Infrastructure**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+| Repo | Description | Stars |
+|------|-------------|-------|
+| [ultra-low-latency-lob](link) | Lock-free C++ matching engine. <450ns wire-to-wire. 1.2M+ events/sec. | ⭐ |
+| [derivatives-pricing-api](link) | SIMD/AVX-512 pricing engine. 10M+ MC paths <12ms. pybind11 bindings. | ⭐ |
+| [hft-market-replay](link) | Nanosecond-precision backtesting. DPDK + custom binary serialization. | ⭐ |
+| [jemalloc-optimization](link) | PR #2967: 4% L1/L2 cache miss reduction in concurrent alloc hot-path. | ⭐ |
 
 ---
 
-## ▪ GitHub
+### 📫 Open To
 
-[![Nitin's GitHub stats](https://github-readme-stats.vercel.app/api?username=NITIN9181&show_icons=true&hide_border=true&hide=prs,issues&card_width=450)](https://github.com/NITIN9181)
+**Quantitative Developer · High-Performance Systems Engineer · C++ Developer (Algorithmic Trading)**
 
----
+Algorithmic trading firms | Prop shops | Hedge funds | HFT firms  
+Remote · Dubai · London · Hong Kong · Singapore
 
-📫 **Open to full-stack and AI engineering roles** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nitinsaviobada/) &nbsp;·&nbsp; [LeetCode — Knight · Top 3%](https://leetcode.com/u/savio0000000000)
+📧 nitinsaviobada@gmail.com | [LinkedIn](your-linkedin) | [LeetCode](your-leetcode)
