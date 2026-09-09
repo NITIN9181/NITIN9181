@@ -1,113 +1,160 @@
-# Nitin Savio Bada
+<div align="center">
+  
+<!-- Dynamic Typing SVG for a cool tech feel -->
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=009688&center=true&vCenter=true&width=600&lines=Full-Stack+AI+Engineer;High-Performance+Systems+(C%2B%2B);Productionizing+LLMs+at+Scale;Bridging+AI+with+Low-Latency" alt="Typing SVG" /></a>
+
+<br/>
+
 **Full-Stack AI Engineer** • India (Remote) • Open to Work
 
-🔗 **Portfolio:** [nitinsaviobada.github.io](https://nitinsaviobada.github.io)  
-📧 **Email:** nitinsaviobada@gmail.com  
-💼 **LinkedIn:** [in/nitinsaviobada](https://linkedin.com/in/nitinsaviobada)  
-🏆 **LeetCode:** [Guardian (2000+, Top 2%)](https://leetcode.com/u/savio0000000000/)
+🔗 [Portfolio](https://nitinsaviobada.github.io) &nbsp;&bull;&nbsp; 📧 [Email](mailto:nitinsaviobada@gmail.com) &nbsp;&bull;&nbsp; 💼 [LinkedIn](https://linkedin.com/in/nitinsaviobada) &nbsp;&bull;&nbsp; 🏆 [LeetCode (Top 2%)](https://leetcode.com/u/savio0000000000/)
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=c%2B%2B&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+<br/>
+
+<!-- AI & ML Badges -->
+![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-FFD21E?style=for-the-badge&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900.svg?style=for-the-badge&logo=NVIDIA&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge&logo=OpenAI&logoColor=white)
+
+<!-- Core Engineering Badges -->
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</div>
 
 ---
 
 ## 👋 About Me
 
-**Full-stack AI Engineer** building production ML/LLM systems for finance & accounting. I combine **modern AI application development** (FastAPI, Next.js, LLMs, RAG, agentic workflows) with **deep systems engineering** (C++20, lock-free concurrency, sub-microsecond latency) — enabling me to build AI systems that are not just smart, but *fast, reliable, and production-grade*.
+I am a **Full-stack AI Engineer** building production ML/LLM systems for finance & accounting. I combine **modern AI application development** (FastAPI, Next.js, LLMs, RAG, agentic workflows) with **deep systems engineering** (C++20, lock-free concurrency, sub-microsecond latency). 
 
-**Education:** M.Sc Mathematics & Computing (CGPA 8.89/10, Top 3%)  
-**Target:** Junior Full-Stack AI Engineer · India-Remote · Visa sponsorship open
+This dual-threat background enables me to build AI systems that are not just smart, but *fast, reliable, and production-grade*.
+
+<div align="center">
+  <table>
+    <tr>
+      <!-- Replace 'savio0000000000' with your exact LeetCode username if needed -->
+      <td align="center"><img src="https://leetcard.jacoblin.cool/savio0000000000?theme=dark&font=Fira%20Code&ext=activity" alt="LeetCode Stats" width="400"/></td>
+      <td align="center"><img src="https://github-readme-stats.vercel.app/api?username=NITIN9181&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" width="400"/></td>
+    </tr>
+  </table>
+</div>
+
+---
+
+> [!IMPORTANT]
+> ### ⚡ The Systems + AI Advantage
+> Building production AI systems requires more than model prompting — it demands **latency optimization, memory management, concurrency correctness, and infrastructure awareness**. 
+> 
+> My C++/quant background gives me this foundation. The same engineering discipline that achieves **270ns order-book latency** (cache-line alignment, zero allocations, correct memory ordering) translates directly to **optimizing LLM inference pipelines, building custom model servers, and debugging production AI latency issues.**
 
 ---
 
 ## 🚀 Flagship AI Projects
 
-| Project | Demo | Stack | Highlight |
-|---------|------|-------|-----------|
-| [**Receipt → Journal Entry Generator**](https://github.com/NITIN9181/Artificial-Intelligence-Receipt-to-Journal-Entry-Generator) | 🌐 [Live](https://artificial-intelligence-receipt-to.vercel.app) · 📖 [API](https://ai-receipt-journal.onrender.com/docs) | FastAPI, Next.js 16, NVIDIA NIM, Supabase, Prisma | **Multimodal LLM → balanced double-entry journal entries** with strict validation, quarantine, and human-in-loop review |
-| [**AP Workflow AI Agent**](https://github.com/NITIN9181/Accounts-Payable-Workflow-AI-Agent) | 🌐 [Live](https://ap-workflow-frontend.vercel.app) | FastAPI, React 18, Tesseract OCR, scikit-learn, Redis | **End-to-end invoice automation**: ingestion → OCR → 3-way matching → ensemble anomaly detection (Z-Score + Isolation Forest) → LLM explanations |
-| [**Bank Anomaly Detection Engine**](https://github.com/NITIN9181/Bank-Anomaly-Detection-Engine) | 🌐 [Live](https://bank-anomaly-detection-engine.vercel.app/) · 📖 [API](https://bank-anomaly-engine-latest.onrender.com/api/v1) | FastAPI, React, Isolation Forest, D3.js, Plaid API | **Real-time fraud detection** with explainability (confidence gauges, feature contributions, what-if simulator) + cross-account fraud ring detection |
-| [**Flight Price Volatility Engine**](https://github.com/NITIN9181/farecast-apac-APAC-Flight-Price-Volatility-Engine) | 💻 Local (GCP required) | BigQuery ML, FastAPI, React, dbt | **MLOps pipeline**: synthetic fare data → BQML boosted trees → BUY/WAIT/WATCH verdicts → CFAR insurance pricing |
-| [**LearnForge AI Course Player**](https://github.com/NITIN9181/LearnForge-AI-Course-Player-Live-Workspace) | 💻 Local (`npm run dev` → `localhost:3000`) | Next.js 16, NVIDIA NIM/Groq, SSE streaming, LangChain | **Split-pane AI tutor**: MDX lessons + live streaming chat with per-lesson personas, task validation, hint system |
-| [**TieOut Reconciliation Agent**](https://github.com/NITIN9181/TieOut-AI-assisted-reconciliation-agentic-month-end-close) | 💻 Local (`uvicorn tieout.api:app --reload`) | FastAPI, SQLAlchemy, Pydantic, Hypothesis | **Agentic month-end close**: deterministic matching (1:1, 1:many, many:many) + AI semantic matching suggestions + approval workflows |
+*(Note: Replace the placeholder `[Add GIF here]` text with actual image URLs of your apps once you record some 5-second GIFs!)*
 
-> **Legend:** 🌐 = Live deployed · 💻 = Local demo (run commands shown) · 📖 = API documentation
+<table>
+  <tr>
+    <td width="35%" align="center">
+      <i>[Add GIF of Receipt App here]</i><br>
+      <img src="https://via.placeholder.com/300x150?text=GIF+of+Receipt+AI" alt="Receipt AI Demo">
+    </td>
+    <td width="65%">
+      <h3><a href="https://github.com/NITIN9181/Artificial-Intelligence-Receipt-to-Journal-Entry-Generator">Receipt → Journal Entry AI</a></h3>
+      <p><b>Multimodal LLM → balanced double-entry journals</b> with strict validation, quarantine, and human-in-loop review.</p>
+      <p>🛠 <b>Stack:</b> FastAPI, Next.js 16, NVIDIA NIM, Supabase</p>
+      <p>🌐 <a href="https://artificial-intelligence-receipt-to.vercel.app">Live Demo</a> &bull; 📖 <a href="https://ai-receipt-journal.onrender.com/docs">API Docs</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="35%" align="center">
+      <i>[Add GIF of AP Workflow here]</i><br>
+      <img src="https://via.placeholder.com/300x150?text=GIF+of+AP+Workflow" alt="AP Workflow Demo">
+    </td>
+    <td width="65%">
+      <h3><a href="https://github.com/NITIN9181/Accounts-Payable-Workflow-AI-Agent">AP Workflow AI Agent</a></h3>
+      <p><b>End-to-end invoice automation:</b> ingestion → OCR → 3-way matching → ensemble anomaly detection (Z-Score + Isolation Forest) → LLM explanations.</p>
+      <p>🛠 <b>Stack:</b> FastAPI, React 18, Tesseract OCR, scikit-learn</p>
+      <p>🌐 <a href="https://ap-workflow-frontend.vercel.app">Live Demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="35%" align="center">
+      <i>[Add GIF of Bank Anomaly here]</i><br>
+      <img src="https://via.placeholder.com/300x150?text=GIF+of+Bank+Anomaly" alt="Bank Anomaly Demo">
+    </td>
+    <td width="65%">
+      <h3><a href="https://github.com/NITIN9181/Bank-Anomaly-Detection-Engine">Bank Anomaly Detection Engine</a></h3>
+      <p><b>Real-time fraud detection</b> with explainability (confidence gauges, feature contributions, what-if simulator).</p>
+      <p>🛠 <b>Stack:</b> FastAPI, React, Isolation Forest, D3.js</p>
+      <p>🌐 <a href="https://bank-anomaly-detection-engine.vercel.app/">Live Demo</a></p>
+    </td>
+  </tr>
+</table>
+
+### 🛠️ More High-Impact Engineering Work
+* **[Ultra-Low Latency LOB](https://github.com/NITIN9181/ultra-low-latency-lob):** Lock-free SPSC, slab allocator, 270ns latency, 2.5M msg/sec.
+* **[Derivatives Pricing Engine](https://github.com/NITIN9181/high-perf-derivatives-api):** C++20, Pybind11, AVX2, 39.5x speedup vs QuantLib.
+* **[LearnForge AI Course Player](https://github.com/NITIN9181/LearnForge-AI-Course-Player-Live-Workspace):** Split-pane AI tutor with MDX lessons + live streaming chat.
 
 ---
 
-## ⚙️ Systems Engineering Depth (My Differentiator)
+## 🏗️ System Architecture: AP Workflow ML Pipeline
+*(Example of how I design scalable AI solutions)*
 
-> *Why a "systems" background matters for AI Engineering:* Building production AI systems requires more than model prompting — it demands **latency optimization, memory management, concurrency correctness, and infrastructure awareness**. My C++/quant background gives me this foundation.
-
-| Project | Systems Skill | AI Engineering Relevance |
-|---------|---------------|--------------------------|
-| [**Ultra-Low Latency LOB**](https://github.com/NITIN9181/ultra-low-latency-lob) | Lock-free SPSC, slab allocator, 270ns latency, 2.5M msg/sec | **LLM serving optimization**: zero-allocation hot paths, cache-line alignment, lock-free queues → directly applicable to high-throughput inference servers |
-| [**Derivatives Pricing Engine**](https://github.com/NITIN9181/high-perf-derivatives-api) | C++20, Pybind11, AVX2, 39.5x vs QuantLib | **Model serving architecture**: batch pre-computation, vectorized inference, fallback chains → pattern for efficient LLM batching & caching |
-| [**Market Data Pipeline**](https://github.com/NITIN9181/hft-market-replay) | SBE codec, Parquet/Arrow, deterministic replay >1.5M events/sec | **Data engineering for ML**: binary serialization, columnar storage, reproducible replay → feature store / training pipeline patterns |
-| **jemalloc Contributor** | Memory allocator internals, lock-rank debugging | **Production infrastructure**: understanding allocator behavior → debugging OOM, latency spikes in GPU/CPU inference workloads |
-
-**Key Insight:** The same engineering discipline that achieves **270ns order-book latency** (cache-line alignment, zero allocations, correct memory ordering) translates directly to **optimizing LLM inference pipelines, building custom model servers, and debugging production AI latency issues**.
+```mermaid
+graph TD
+    A[Invoice Ingestion] -->|Raw PDF/Image| B(Tesseract OCR)
+    B -->|Extracted Text| C{3-Way Matching Engine}
+    C -->|Match| D[Approved Queue]
+    C -->|Mismatch / Anomaly| E(Ensemble Anomaly Detection)
+    E -->|Features| F((Isolation Forest))
+    E -->|Features| G((Z-Score))
+    F --> H[LLM Explainability Service]
+    G --> H
+    H -->|Human-readable alerts| I[Human-in-the-Loop Review UI]
+```
 
 ---
 
-## 🛠 Technical Competencies
+## 💻 Tech Stack Deep Dive
 
 ### AI / ML Engineering
-- **LLM Applications**: NVIDIA NIM, Groq, OpenAI-compatible APIs, LangChain, SSE streaming, RAG, agentic workflows
-- **ML Models**: Isolation Forest, Z-Score ensembles, XGBoost, BQML, scikit-learn, feature engineering
-- **Computer Vision**: Tesseract OCR, multimodal vision LLMs (Llama-4-Maverick, Qwen2.5-VL)
-- **Evaluation & Guardrails**: Confidence scoring, fallback chains, adversarial testing, what-if analysis
+- **LLM Applications:** NVIDIA NIM, Groq, OpenAI APIs, LangChain, SSE streaming, RAG, agentic workflows
+- **ML Models:** Isolation Forest, Z-Score ensembles, XGBoost, BQML, scikit-learn
+- **Computer Vision:** Tesseract OCR, multimodal vision LLMs (Llama-4-Maverick, Qwen2.5-VL)
 
 ### Full-Stack Development
-- **Backend**: FastAPI (async, WebSocket, background tasks), Pydantic v2, SQLAlchemy 2.0, Alembic
-- **Frontend**: Next.js 16 (App Router), React 19, TypeScript strict, Tailwind CSS, TanStack Query, shadcn/ui
-- **Database**: PostgreSQL (Supabase), SQLite (local), Prisma ORM, Redis (caching, queues, pub/sub)
-- **DevOps**: Docker, GitHub Actions CI/CD, Vercel, Render, BigQuery, GCP Pub/Sub
+- **Backend:** FastAPI (async, WebSocket, background tasks), Pydantic v2, SQLAlchemy, Alembic
+- **Frontend:** Next.js 16 (App Router), React 19, TypeScript strict, Tailwind CSS, TanStack Query
+- **Databases & DevOps:** PostgreSQL (Supabase), Redis, Docker, GitHub Actions, Vercel, Render
 
-### Systems & Infrastructure (The "Senior" Signal)
-- **C++20**: Templates, concepts, `std::execution`, atomics (`acquire/release`), lock-free data structures
-- **Performance**: Custom allocators (slab, arena), cache-line optimization, SIMD (AVX2), `perf` profiling
-- **Concurrency**: SPSC/MPSC queues, sole-writer architectures, false-sharing elimination
-- **Build Systems**: CMake, vcpkg, FetchContent, cross-platform (MSVC, GCC, Clang)
+### Systems & Infrastructure (C++)
+- **Modern C++:** C++20, Templates, concepts, atomics (`acquire/release`), lock-free structures
+- **Performance:** Custom allocators (slab, arena), cache-line optimization, SIMD (AVX2), `perf`
 
 ---
 
-## 🏆 Signals & Recognition
+## 🌟 Open Source & Academics
 
-### Open Source Contributions
-- **jemalloc** — Merged PRs [#2815](https://github.com/jemalloc/jemalloc/pull/2815) (memory leak fix) + [#2892](https://github.com/jemalloc/jemalloc/pull/2892) (lock-rank fix) — allocator used by Meta, Firefox, Redis
-- **seastar** (ScyllaDB), **folly** (Meta), **pydantic**, **quickfix**, **concurrentqueue** — Active forks for learning/contributing
-
-### Competitive Programming
-- **LeetCode Guardian** — Rating 2000+ · Global Top 2% · 500+ problems solved
-- Consistent Top 3% in weekly contests under strict time constraints
-
-### Education
-- **M.Sc Mathematics & Computing** — Stochastic Calculus, Numerical Linear Algebra, Convex Optimization, CGPA 8.89/10 (Top 3)
-
----
-
-## 🎯 Seeking: Junior Full-Stack AI Engineer (India-Remote)
-
-**Ideal Role:** Building production AI/ML features end-to-end — from data pipelines and model serving to React/Next.js interfaces and developer experience.
-
-**What I Bring:**
-- ✅ **Full-stack AI delivery**: 6+ shipped projects with live demos (FastAPI + Next.js + LLMs)
-- ✅ **Systems thinking**: Can optimize inference latency, debug memory issues, design scalable APIs
-- ✅ **Finance domain**: Accounting workflows, anomaly detection, reconciliation, pricing models
-- ✅ **Production habits**: CI/CD, testing (pytest, Vitest, Playwright), type safety, observability
-- ✅ **Learning velocity**: Self-taught C++20, Rust, Scala, ZIO, modern React — all via building real systems
-
-**Visa:** Indian passport · Open to sponsorship for international remote roles  
-**Availability:** Immediate · Notice period: 30 days
+*   **jemalloc Contributor:** Merged PRs [#2815](https://github.com/jemalloc/jemalloc/pull/2815) (memory leak fix) + [#2892](https://github.com/jemalloc/jemalloc/pull/2892) (lock-rank fix) in the memory allocator used by Meta, Firefox, and Redis.
+*   **M.Sc Mathematics & Computing:** Stochastic Calculus, Numerical Linear Algebra, Convex Optimization. CGPA 8.89/10 (Top 3%).
 
 ---
 
 > *"The best AI engineers are systems engineers who understand that models are just one component in a production pipeline."*
 
-**Let's connect:** [Email](mailto:nitinsaviobada@gmail.com) · [LinkedIn](https://linkedin.com/in/nitinsaviobada) · [LeetCode](https://leetcode.com/u/savio0000000000/)
+🎯 **Current Status:** Looking for a Junior Full-Stack AI Engineer role building production AI/ML features end-to-end.<br>
+🌍 **Availability:** Open to remote global opportunities (Visa sponsorship open, Indian Passport). 30 days notice.<br>
+💬 **Let's Talk:** [nitinsaviobada@gmail.com](mailto:nitinsaviobada@gmail.com)
+
+<div align="center">
+<br/>
+<img src="https://komarev.com/ghpvc/?username=NITIN9181&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</div>
