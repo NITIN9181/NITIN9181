@@ -1,4 +1,3 @@
-8RRASSZQ
 # Nitin Savio Bada — Low-Latency Systems & Quantitative Developer
 
 🔗 [Portfolio](https://nitinsaviobada.github.io/) • 📧 nitinsaviobada@gmail.com • 💼 [LinkedIn](https://linkedin.com/in/nitinsaviobada) • 🏆 [LeetCode Knight (Top 3%)](https://leetcode.com/u/savio0000000000/)
